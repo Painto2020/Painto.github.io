@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Noticias</title>
+</head>
+<body>
+
+    
+    <header>
+        <h1>Portal de Noticias</h1>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Política</a></li>
+                <li><a href="#">Economía</a></li>
+                <li><a href="#">Deportes</a></li>
+                <li><a href="#">Tecnología</a></li>
+            </ul>
+        </nav>
+
+        <form role="search">
+            <input type="search" placeholder="Buscar noticias">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Noticia principal -->
+        <article>
+            <header>
+                <h2>Noticia Principal del Día</h2>
+                <p>
+                    <time datetime="2026-06-06">6 de junio de 2026</time>
+                </p>
+            </header>
+
+            <img src="hero.jpg" alt="Imagen de la noticia principal">
+
+            <p>
+                Resumen de la noticia más importante del día.
+            </p>
+
+            <a href="#">Leer noticia completa</a>
+        </article>
+
+        <!-- Noticias destacadas -->
+        <section aria-labelledby="destacadas">
+            <h2 id="destacadas">Noticias Destacadas</h2>
+
+            <article>
+                <h3>Título de noticia destacada 1</h3>
+                <p>Resumen breve.</p>
+                <a href="#">Leer más</a>
+            </article>
+
+            <article>
+                <h3>Título de noticia destacada 2</h3>
+                <p>Resumen breve.</p>
+                <a href="#">Leer más</a>
+            </article>
+
+            <article>
+                <h3>Título de noticia destacada 3</h3>
+                <p>Resumen breve.</p>
+                <a href="#">Leer más</a>
+            </article>
+        </section>
+
+        <!-- Últimas noticias -->
+        <section aria-labelledby="ultimas">
+            <h2 id="ultimas">Últimas Noticias</h2>
+
+            <article>
+                <h3>Última noticia 1</h3>
+                <time datetime="2026-06-06T09:30">09:30</time>
+            </article>
+
+            <article>
+                <h3>Última noticia 2</h3>
+                <time datetime="2026-06-06T10:15">10:15</time>
+            </article>
+
+            <article>
+                <h3>Última noticia 3</h3>
+                <time datetime="2026-06-06T11:00">11:00</time>
+            </article>
+        </section>
+
+        <!-- Opinión -->
+        <section aria-labelledby="opinion">
+            <h2 id="opinion">Opinión</h2>
+
+            <article>
+                <h3>La economía actual</h3>
+                <p>Por Juan Pérez</p>
+            </article>
+
+            <article>
+                <h3>El futuro de la tecnología</h3>
+                <p>Por María Gómez</p>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Contenido complementario -->
+    <aside>
+
+        <section>
+            <h2>Tendencias</h2>
+            <ul>
+                <li><a href="#">Elecciones</a></li>
+                <li><a href="#">Mundial</a></li>
+                <li><a href="#">Inteligencia Artificial</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Newsletter</h2>
+            <form>
+                <input type="email" placeholder="Tu correo">
+                <button type="submit">Suscribirse</button>
+            </form>
+        </section>
+
+    </aside>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 Portal de Noticias. Todos los derechos reservados.</p>
+
+        <nav aria-label="Enlaces legales">
+            <ul>
+                <li><a href="#">Términos y condiciones</a></li>
+                <li><a href="#">Política de privacidad</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>
